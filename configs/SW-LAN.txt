@@ -1,0 +1,8 @@
+enable
+configure terminal
+hostname SW-LAN
+interface fa0/2
+ shutdown
+exit
+end
+write memory
